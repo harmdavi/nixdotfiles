@@ -98,15 +98,19 @@ withUWSM = true;
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
+    wireplumber.enable = true;
     # If you want to use JACK applications, uncomment this
     #jack.enable = true;
 
+    
+
     # use the example session manager (no others are packaged yet so this is enabled by default,
     # no need to redefine it in your config for now)
-    #media-session.enable = true;
+   # media-session.enable = true;
+
   };
 
-
+  hardware.alsa.enableRecorder = true;
 
 
 hardware.bluetooth = {
@@ -141,7 +145,7 @@ services.blueman.enable = true;
   users.users.david = {
     isNormalUser = true;
     description = "David";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [ "networkmanager" "wheel" "audio""video" ];
     packages = with pkgs; [
     #  thunderbird
     ];
@@ -196,6 +200,8 @@ services.blueman.enable = true;
      pkgs.harper
      pkgs.jdk
      pkgs.zotero
+
+     pkgs.whisper-cpp
 
      pkgs.ripgrep 
      pkgs.luarocks
