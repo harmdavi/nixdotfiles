@@ -183,6 +183,9 @@ services.blueman.enable = true;
 (import ./appbuild/nvim.nix { inherit pkgs;})
 (import ./appbuild/treesittercli.nix { inherit pkgs;})
 
+#*** Begin Freecad Installation ***
+#(import ./appbuild/freecad.nix { inherit pkgs;})
+
 
 #** LSP **
      pkgs.tree-sitter
@@ -223,12 +226,18 @@ services.blueman.enable = true;
      pkgs.gcc
      pkgs.gnumake
      pkgs.yt-dlp
-     pkgs.freecad
+#     pkgs.freecad
      pkgs.keepassxc
      pkgs.localsend
      pkgs.inkscape
      pkgs.libreoffice
      pkgs.mpv
+
+#*** For Fun***
+#This app is for turning pictures into ascii characters.
+     pkgs.chafa
+     pkgs.figlet
+
 
 #used for GPG encryption
      pkgs.gnupg
