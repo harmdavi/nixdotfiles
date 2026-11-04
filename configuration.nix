@@ -184,7 +184,14 @@ services.blueman.enable = true;
 (import ./appbuild/treesittercli.nix { inherit pkgs;})
 
 #*** Begin Freecad Installation ***
+
+(pkgs.callPackage ./appbuild/freecad.nix { })
+
+#(pkgs.callPackage ./appbuild/freecad.nix {})
 #(import ./appbuild/freecad.nix { inherit pkgs;})
+#environment.systemPackages = [
+#  (pkgs.callPackage ./appbuild/freecad.nix {})
+#];
 
 
 #** LSP **
@@ -232,6 +239,7 @@ services.blueman.enable = true;
      pkgs.inkscape
      pkgs.libreoffice
      pkgs.mpv
+     pkgs.zoom-us
 
 #*** For Fun***
 #This app is for turning pictures into ascii characters.
@@ -247,6 +255,7 @@ services.blueman.enable = true;
 #*** END PROGRAMS *** 
 
 #*** BEGIN HYPERLAND TOOLS ***
+     pkgs.rofimoji
      pkgs.ydotool
      pkgs.quickshell
      pkgs.ghostty
@@ -265,6 +274,8 @@ services.blueman.enable = true;
      # Note that hypridle is how you can make your screen lock after a certian amount of time
      pkgs.hypridle
      pkgs.brightnessctl
+     #Note. The following is to see the wifi manager applet. to run use nm-applet
+     pkgs.nmgui
 
 #*** END HYPERLAND TOOLS ***
 
