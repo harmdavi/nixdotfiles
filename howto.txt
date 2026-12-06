@@ -69,4 +69,9 @@ Then you can go back to your folder and add the remote github repository.
 
 git remote add [name of push service] [SSH URL key]
 
+*** WIFI CONNECTION***
+To list the wifi network:
+nmcli device wifi llist 
 
+To connect: 
+nmcli device wifi connect "<SSID>" password "<password>"

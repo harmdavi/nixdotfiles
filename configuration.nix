@@ -225,6 +225,7 @@ services.blueman.enable = true;
      pkgs.mpd
      pkgs.mpc
      pkgs.rmpc
+# The following package is used to rip CD disks.
      pkgs.kdePackages.k3b
 
 #*** BEGIN PROGRAMS *** 
@@ -255,7 +256,12 @@ services.blueman.enable = true;
 #*** END PROGRAMS *** 
 
 #*** BEGIN HYPERLAND TOOLS ***
+#** For Emoji **
      pkgs.rofimoji
+     pkgs.rofi
+     pkgs.wtype
+     pkgs.noto-fonts-color-emoji
+
      pkgs.ydotool
      pkgs.quickshell
      pkgs.ghostty
